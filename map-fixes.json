@@ -9,6 +9,27 @@
     8643,
     11393
   ],
-  "edit": [],
+  "edit": [
+    {
+      "id": 7075,
+      "name": "Gelbstein's Bakery",
+      "lat": 40.09459,
+      "lon": -74.21493,
+      "address": "415 Clifton Ave, Lakewood, NJ 08701, USA",
+      "phone": "+1 732-363-3636",
+      "website": "https://www.gelbsteinsbakery.com/",
+      "kashrus": "With certification",
+      "certifiers": "KCL — Kehillos Chareidim of Lakewood & Central Jersey",
+      "hours": [
+        "07:00–18:00",
+        "07:00–18:00",
+        "07:00–18:00",
+        "07:00–18:00",
+        "07:00–20:00",
+        "07:00–15:00",
+        "Closed"
+      ]
+    }
+  ],
   "add": []
 }

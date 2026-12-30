@@ -29,6 +29,22 @@
         "07:00–15:00",
         "Closed"
       ]
+    },
+    {
+      "id": 2618,
+      "name": "Lampari Kosher Supermarkt",
+      "address": "Damaschkestraße 31, 10711 Berlin, Germany",
+      "certifiers": "Products under Badatz, Kedassia, OU and other common hechsherim",
+      "kosherType": "Mehadrin only · Glatt & chalak · Pas & chalav Yisroel",
+      "hours": [
+        "Closed",
+        "09:00–18:00",
+        "09:00–18:00",
+        "09:00–18:00",
+        "09:00–18:00",
+        "09:00–16:00",
+        "Closed"
+      ]
     }
   ],
   "add": []
